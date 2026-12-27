@@ -753,7 +753,7 @@
     "category": "fintech",
     "location_filter": "israel",
     "discovered_at": "2026-05-04T18:54:33.370404+00:00",
-    "last_verified_at": "2026-12-20T11:27:44.669731+00:00",
+    "last_verified_at": "2026-12-27T12:24:38.868361+00:00",
     "last_jobs_pulled_at": "2026-12-24T14:30:18.995830+00:00",
     "consecutive_failures": 0
   },
@@ -771,7 +771,7 @@
     "category": "fintech",
     "location_filter": "israel",
     "discovered_at": "2026-05-04T18:54:33.370404+00:00",
-    "last_verified_at": "2026-12-20T11:27:44.669731+00:00",
+    "last_verified_at": "2026-12-27T12:24:38.868361+00:00",
     "last_jobs_pulled_at": "2026-12-24T14:30:19.035916+00:00",
     "consecutive_failures": 0
   },
@@ -903,7 +903,7 @@
   },
   {
     "name": "BAND",
-    "website": "https://js.hscollectedforms.net",
+    "website": "https://js.hs-scripts.com",
     "source_vc": "Team8",
     "vc_tier": 1,
     "careers_url": null,
@@ -919,7 +919,7 @@
   },
   {
     "name": "FlowRx",
-    "website": "https://js.hscollectedforms.net",
+    "website": "https://js.hs-scripts.com",
     "source_vc": "Team8",
     "vc_tier": 1,
     "careers_url": null,
@@ -937,7 +937,7 @@
   },
   {
     "name": "Dimer Health",
-    "website": "https://js.hs-analytics.net",
+    "website": "https://js.hs-scripts.com",
     "source_vc": "Team8",
     "vc_tier": 1,
     "careers_url": null,
@@ -969,7 +969,7 @@
   },
   {
     "name": "Fig",
-    "website": "https://js.hs-analytics.net",
+    "website": "https://js.hs-scripts.com",
     "source_vc": "Team8",
     "vc_tier": 1,
     "careers_url": null,
@@ -1850,7 +1850,7 @@
       "token": "96B41ED041ED12D654C3388241ED12D654C3"
     },
     "discovered_at": "2026-05-04T22:13:14.592767+00:00",
-    "last_verified_at": "2026-11-22T13:51:54.831435+00:00",
+    "last_verified_at": "2026-12-27T12:24:38.868361+00:00",
     "last_jobs_pulled_at": "2026-12-24T14:30:51.904444+00:00",
     "consecutive_failures": 0,
     "category": "cyber",
@@ -2125,7 +2125,7 @@
       "token": "94440DC0944094401BCC12882510"
     },
     "discovered_at": "2026-05-04T22:13:39.140529+00:00",
-    "last_verified_at": "2026-12-20T11:27:44.669731+00:00",
+    "last_verified_at": "2026-12-27T12:24:38.868361+00:00",
     "last_jobs_pulled_at": "2026-12-24T14:30:57.181345+00:00",
     "consecutive_failures": 0,
     "ats_source": "gemini-2.5-pro",
@@ -3183,7 +3183,7 @@
       "token": "37.009"
     },
     "discovered_at": "2026-05-04T22:15:11.920308+00:00",
-    "last_verified_at": "2026-12-20T11:27:44.669731+00:00",
+    "last_verified_at": "2026-12-27T12:24:38.868361+00:00",
     "last_jobs_pulled_at": "2026-12-24T14:31:01.568694+00:00",
     "consecutive_failures": 0,
     "category": "general",
@@ -3202,7 +3202,7 @@
       "token": "B6.00F"
     },
     "discovered_at": "2026-05-04T22:15:12.743648+00:00",
-    "last_verified_at": "2026-12-20T11:27:44.669731+00:00",
+    "last_verified_at": "2026-12-27T12:24:38.868361+00:00",
     "last_jobs_pulled_at": "2026-12-24T14:31:01.818221+00:00",
     "consecutive_failures": 0,
     "category": "general",
@@ -3506,7 +3506,7 @@
       "token": "8A.00C"
     },
     "discovered_at": "2026-05-04T22:15:31.314789+00:00",
-    "last_verified_at": "2026-12-20T11:27:44.669731+00:00",
+    "last_verified_at": "2026-12-27T12:24:38.868361+00:00",
     "last_jobs_pulled_at": "2026-12-24T14:31:02.873962+00:00",
     "consecutive_failures": 0,
     "category": "general",
@@ -4007,7 +4007,7 @@
       "token": "72.006"
     },
     "discovered_at": "2026-05-04T22:17:14.176324+00:00",
-    "last_verified_at": "2026-12-20T11:27:44.669731+00:00",
+    "last_verified_at": "2026-12-27T12:24:38.868361+00:00",
     "last_jobs_pulled_at": "2026-12-24T14:31:04.207146+00:00",
     "consecutive_failures": 0,
     "ats_source": "gemini-2.5-pro",
@@ -4045,7 +4045,7 @@
       "board_token": "appsflyer"
     },
     "discovered_at": "2026-05-04T22:17:16.871044+00:00",
-    "last_verified_at": "2026-12-20T11:27:44.669731+00:00",
+    "last_verified_at": "2026-12-27T12:24:38.868361+00:00",
     "last_jobs_pulled_at": "2026-12-24T14:31:04.307953+00:00",
     "consecutive_failures": 0,
     "category": "general",
@@ -5265,7 +5265,7 @@
       "token": "954414C02550414C4AA01BFC12A81BFC2550"
     },
     "discovered_at": "2026-05-04T22:19:38.506974+00:00",
-    "last_verified_at": "2026-12-20T11:27:44.669731+00:00",
+    "last_verified_at": "2026-12-27T12:24:38.868361+00:00",
     "last_jobs_pulled_at": "2026-12-24T14:31:06.894486+00:00",
     "consecutive_failures": 0,
     "skip_discovery": true,
@@ -9610,7 +9610,7 @@
       "token": "99343059931CB999339721CB9264C1CB9993"
     },
     "discovered_at": "2026-05-04T22:27:12.611224+00:00",
-    "last_verified_at": "2026-12-20T11:27:44.669731+00:00",
+    "last_verified_at": "2026-12-27T12:24:38.868361+00:00",
     "last_jobs_pulled_at": "2026-12-24T14:31:49.912007+00:00",
     "consecutive_failures": 0,
     "ats_source": "gemini-2.5-pro",
@@ -11908,7 +11908,7 @@
     "category": "cyber",
     "location_filter": "israel",
     "discovered_at": "2026-05-04T22:31:35.530163+00:00",
-    "last_verified_at": "2026-12-20T11:27:44.669731+00:00",
+    "last_verified_at": "2026-12-27T12:24:38.868361+00:00",
     "last_jobs_pulled_at": "2026-12-24T14:31:56.913533+00:00",
     "consecutive_failures": 0
   },
@@ -32086,7 +32086,7 @@
     "category": "general",
     "location_filter": "israel",
     "discovered_at": "2026-05-07T11:24:33.472448+00:00",
-    "last_verified_at": "2026-12-20T11:27:44.669731+00:00",
+    "last_verified_at": "2026-12-27T12:24:38.868361+00:00",
     "last_jobs_pulled_at": "2026-12-24T14:33:42.666575+00:00",
     "consecutive_failures": 0
   },
@@ -32178,7 +32178,7 @@
       "token": "AF24C9E4C9E015E457906282579036BA36BA"
     },
     "discovered_at": "2026-05-17T11:24:29.799753+00:00",
-    "last_verified_at": "2026-12-20T11:27:44.669731+00:00",
+    "last_verified_at": "2026-12-27T12:24:38.868361+00:00",
     "last_jobs_pulled_at": "2026-12-24T14:33:43.510482+00:00",
     "consecutive_failures": 0,
     "category": "cyber",
@@ -32492,7 +32492,7 @@
     "category": "general",
     "location_filter": "israel",
     "discovered_at": "2026-05-17T11:32:14.759406+00:00",
-    "last_verified_at": "2026-12-20T11:27:44.669731+00:00",
+    "last_verified_at": "2026-12-27T12:24:38.868361+00:00",
     "last_jobs_pulled_at": "2026-12-24T14:33:47.418817+00:00",
     "consecutive_failures": 0
   },
@@ -32616,7 +32616,7 @@
     "category": "general",
     "location_filter": "israel",
     "discovered_at": "2026-05-17T11:32:14.759406+00:00",
-    "last_verified_at": "2026-12-20T11:27:44.669731+00:00",
+    "last_verified_at": "2026-12-27T12:24:38.868361+00:00",
     "last_jobs_pulled_at": null,
     "consecutive_failures": 0
   },
@@ -32648,7 +32648,7 @@
       "token": "6342538634037D42B6C129C18D0129CC68"
     },
     "discovered_at": "2026-05-17T11:54:39.783582+00:00",
-    "last_verified_at": "2026-12-20T11:27:44.669731+00:00",
+    "last_verified_at": "2026-12-27T12:24:38.868361+00:00",
     "last_jobs_pulled_at": "2026-12-24T14:33:49.445678+00:00",
     "consecutive_failures": 0,
     "category": "general",
@@ -32755,7 +32755,7 @@
       "company_slug": "real"
     },
     "discovered_at": "2026-05-17T11:56:29.641392+00:00",
-    "last_verified_at": "2026-12-20T11:27:44.669731+00:00",
+    "last_verified_at": "2026-12-27T12:24:38.868361+00:00",
     "last_jobs_pulled_at": "2026-12-24T14:33:49.813094+00:00",
     "consecutive_failures": 0,
     "category": "general",
@@ -34231,7 +34231,7 @@
     "ats": "other",
     "ats_params": {},
     "discovered_at": "2026-05-24T08:20:29.979365+00:00",
-    "last_verified_at": "2026-12-20T11:27:44.669731+00:00",
+    "last_verified_at": "2026-12-27T12:24:38.868361+00:00",
     "last_jobs_pulled_at": null,
     "consecutive_failures": 0,
     "skip_discovery": true,
@@ -36985,7 +36985,7 @@
   },
   {
     "name": "Tribal",
-    "website": "https://js.hscollectedforms.net",
+    "website": "https://js.hs-scripts.com",
     "source_vc": "Team8",
     "vc_tier": 1,
     "careers_url": null,
@@ -37471,7 +37471,7 @@
       "token": "7C42E981F101F10365C174C2E98F88F880"
     },
     "discovered_at": "2026-06-14T09:08:50.748930+00:00",
-    "last_verified_at": "2026-12-20T11:27:44.669731+00:00",
+    "last_verified_at": "2026-12-27T12:24:38.868361+00:00",
     "last_jobs_pulled_at": "2026-12-24T14:33:58.405938+00:00",
     "consecutive_failures": 0,
     "category": "cyber",
@@ -37900,8 +37900,8 @@
   {
     "name": "Quantumtransistors",
     "website": "https://quantumtransistors.com",
-    "source_vc": "Entrée Capital",
-    "vc_tier": 2,
+    "source_vc": "10D",
+    "vc_tier": 1,
     "careers_url": "https://quantumtransistors.com/career/",
     "ats": "unknown",
     "ats_params": {},
@@ -38497,7 +38497,7 @@
     "ats": "other",
     "ats_params": {},
     "discovered_at": "2026-06-14T09:11:22.403436+00:00",
-    "last_verified_at": "2026-12-20T11:27:44.669731+00:00",
+    "last_verified_at": "2026-12-27T12:24:38.868361+00:00",
     "last_jobs_pulled_at": null,
     "consecutive_failures": 0,
     "category": "cyber",
@@ -38578,7 +38578,7 @@
     "ats": "other",
     "ats_params": {},
     "discovered_at": "2026-06-14T09:11:24.278118+00:00",
-    "last_verified_at": "2026-12-20T11:27:44.669731+00:00",
+    "last_verified_at": "2026-12-27T12:24:38.868361+00:00",
     "last_jobs_pulled_at": null,
     "consecutive_failures": 0,
     "category": "cyber",
@@ -39355,7 +39355,7 @@
       "org_name": "matia"
     },
     "discovered_at": "2026-06-14T09:12:16.662624+00:00",
-    "last_verified_at": "2026-12-20T11:27:44.669731+00:00",
+    "last_verified_at": "2026-12-27T12:24:38.868361+00:00",
     "last_jobs_pulled_at": "2026-12-24T14:34:02.151646+00:00",
     "consecutive_failures": 0,
     "category": "general",
@@ -45256,7 +45256,7 @@
       "board_host": "careers.viola-group.com"
     },
     "discovered_at": "2026-07-05T08:37:48.202220+00:00",
-    "last_verified_at": "2026-11-22T13:42:11.147213+00:00",
+    "last_verified_at": "2026-12-27T12:15:25.617085+00:00",
     "last_jobs_pulled_at": "2026-12-24T14:35:00.057100+00:00",
     "consecutive_failures": 0
   },
@@ -45372,7 +45372,7 @@
   },
   {
     "name": "Encore",
-    "website": "https://js.hs-banner.com",
+    "website": "https://js.hs-scripts.com",
     "source_vc": "Team8",
     "vc_tier": 1,
     "careers_url": "https://www.encr.ai/careers",
@@ -45461,7 +45461,7 @@
     "ats": "unknown",
     "ats_params": {},
     "discovered_at": "2026-08-09T06:42:25.551947+00:00",
-    "last_verified_at": "2026-11-22T13:48:38.511148+00:00",
+    "last_verified_at": "2026-12-27T12:20:48.520955+00:00",
     "last_jobs_pulled_at": null,
     "consecutive_failures": 0
   },
@@ -45474,7 +45474,7 @@
     "ats": "unknown",
     "ats_params": {},
     "discovered_at": "2026-08-09T06:42:27.257183+00:00",
-    "last_verified_at": "2026-11-22T13:48:42.428134+00:00",
+    "last_verified_at": "2026-12-27T12:20:52.439655+00:00",
     "last_jobs_pulled_at": null,
     "consecutive_failures": 0
   },
@@ -45489,7 +45489,7 @@
       "org_name": "volta"
     },
     "discovered_at": "2026-08-09T06:42:27.544327+00:00",
-    "last_verified_at": "2026-11-22T13:48:43.178027+00:00",
+    "last_verified_at": "2026-12-27T12:20:53.641599+00:00",
     "last_jobs_pulled_at": "2026-12-24T14:35:00.381575+00:00",
     "consecutive_failures": 0
   },
@@ -45502,7 +45502,7 @@
     "ats": "unknown",
     "ats_params": {},
     "discovered_at": "2026-08-09T06:43:43.897184+00:00",
-    "last_verified_at": "2026-11-22T13:50:03.218020+00:00",
+    "last_verified_at": "2026-12-27T12:22:43.170511+00:00",
     "last_jobs_pulled_at": null,
     "consecutive_failures": 0
   },
@@ -46380,7 +46380,7 @@
     "ats": "unknown",
     "ats_params": {},
     "discovered_at": "2026-09-13T10:44:46.075095+00:00",
-    "last_verified_at": "2026-11-22T13:43:53.150055+00:00",
+    "last_verified_at": "2026-12-27T12:17:27.151520+00:00",
     "last_jobs_pulled_at": null,
     "consecutive_failures": 0
   },
@@ -46393,7 +46393,7 @@
     "ats": "unknown",
     "ats_params": {},
     "discovered_at": "2026-09-13T10:44:46.839255+00:00",
-    "last_verified_at": "2026-11-22T13:43:51.668847+00:00",
+    "last_verified_at": "2026-12-27T12:17:24.725934+00:00",
     "last_jobs_pulled_at": null,
     "consecutive_failures": 0
   },
@@ -46406,7 +46406,7 @@
     "ats": "unknown",
     "ats_params": {},
     "discovered_at": "2026-09-13T10:45:02.859851+00:00",
-    "last_verified_at": "2026-11-22T13:51:53.669146+00:00",
+    "last_verified_at": "2026-12-27T12:24:36.706025+00:00",
     "last_jobs_pulled_at": null,
     "consecutive_failures": 0
   },
@@ -46419,7 +46419,7 @@
     "ats": "unknown",
     "ats_params": {},
     "discovered_at": "2026-09-13T10:45:02.869369+00:00",
-    "last_verified_at": "2026-11-22T13:51:53.674436+00:00",
+    "last_verified_at": "2026-12-27T12:24:36.711635+00:00",
     "last_jobs_pulled_at": null,
     "consecutive_failures": 0
   },
@@ -46434,7 +46434,7 @@
       "org_name": "cognition"
     },
     "discovered_at": "2026-09-13T10:54:33.415739+00:00",
-    "last_verified_at": "2026-11-22T13:51:54.206252+00:00",
+    "last_verified_at": "2026-12-27T12:24:37.540925+00:00",
     "last_jobs_pulled_at": "2026-12-24T14:35:03.121669+00:00",
     "consecutive_failures": 0
   },
@@ -46449,7 +46449,7 @@
       "org_name": "gimlet"
     },
     "discovered_at": "2026-09-13T10:54:33.729225+00:00",
-    "last_verified_at": "2026-11-22T13:48:39.610216+00:00",
+    "last_verified_at": "2026-12-27T12:20:49.555133+00:00",
     "last_jobs_pulled_at": "2026-12-24T14:35:03.154995+00:00",
     "consecutive_failures": 0
   },
@@ -46464,7 +46464,7 @@
       "org_name": "Lightfield"
     },
     "discovered_at": "2026-09-13T10:54:34.166381+00:00",
-    "last_verified_at": "2026-11-22T13:48:40.689053+00:00",
+    "last_verified_at": "2026-12-27T12:20:50.313334+00:00",
     "last_jobs_pulled_at": "2026-12-24T14:35:03.188762+00:00",
     "consecutive_failures": 0
   },
@@ -46477,7 +46477,7 @@
     "ats": "unknown",
     "ats_params": {},
     "discovered_at": "2026-09-13T10:57:09.553888+00:00",
-    "last_verified_at": "2026-11-22T13:51:29.405028+00:00",
+    "last_verified_at": "2026-12-27T12:23:55.666553+00:00",
     "last_jobs_pulled_at": null,
     "consecutive_failures": 0
   },
@@ -46490,7 +46490,7 @@
     "ats": "unknown",
     "ats_params": {},
     "discovered_at": "2026-09-13T10:57:10.021021+00:00",
-    "last_verified_at": "2026-11-22T13:51:28.665591+00:00",
+    "last_verified_at": "2026-12-27T12:23:55.355780+00:00",
     "last_jobs_pulled_at": null,
     "consecutive_failures": 0
   },
@@ -46503,7 +46503,7 @@
     "ats": "unknown",
     "ats_params": {},
     "discovered_at": "2026-09-13T10:57:41.747479+00:00",
-    "last_verified_at": "2026-11-22T13:51:52.801245+00:00",
+    "last_verified_at": "2026-12-27T12:24:20.013585+00:00",
     "last_jobs_pulled_at": null,
     "consecutive_failures": 0
   },
@@ -46835,7 +46835,7 @@
     "ats": "unknown",
     "ats_params": {},
     "discovered_at": "2026-10-18T10:02:54.385854+00:00",
-    "last_verified_at": "2026-11-22T13:43:54.406381+00:00",
+    "last_verified_at": "2026-12-27T12:24:38.118970+00:00",
     "last_jobs_pulled_at": null,
     "consecutive_failures": 0
   },
@@ -46848,7 +46848,7 @@
     "ats": "unknown",
     "ats_params": {},
     "discovered_at": "2026-10-18T10:02:55.127153+00:00",
-    "last_verified_at": "2026-11-22T13:51:54.739237+00:00",
+    "last_verified_at": "2026-12-27T12:24:38.755006+00:00",
     "last_jobs_pulled_at": null,
     "consecutive_failures": 0
   },
@@ -46863,7 +46863,7 @@
       "org_name": "typesafe-ai"
     },
     "discovered_at": "2026-10-18T10:08:49.956048+00:00",
-    "last_verified_at": "2026-11-22T13:48:42.666264+00:00",
+    "last_verified_at": "2026-12-27T12:20:52.763448+00:00",
     "last_jobs_pulled_at": "2026-12-24T14:35:03.713092+00:00",
     "consecutive_failures": 0
   },
@@ -47173,7 +47173,7 @@
   },
   {
     "name": "Plurai",
-    "website": "https://js.hscollectedforms.net",
+    "website": "https://www.plurai.ai",
     "source_vc": "Team8",
     "vc_tier": 1,
     "careers_url": null,
@@ -47418,7 +47418,7 @@
     "ats": "unknown",
     "ats_params": {},
     "discovered_at": "2026-11-22T13:43:51.805194+00:00",
-    "last_verified_at": "2026-11-22T13:43:51.805207+00:00",
+    "last_verified_at": "2026-12-27T12:17:25.071151+00:00",
     "last_jobs_pulled_at": null,
     "consecutive_failures": 0
   },
@@ -47431,7 +47431,7 @@
     "ats": "unknown",
     "ats_params": {},
     "discovered_at": "2026-11-22T13:43:52.953300+00:00",
-    "last_verified_at": "2026-11-22T13:43:52.953315+00:00",
+    "last_verified_at": "2026-12-27T12:17:26.817189+00:00",
     "last_jobs_pulled_at": null,
     "consecutive_failures": 0
   },
@@ -47440,11 +47440,11 @@
     "website": "http://www.phantomgi.com",
     "source_vc": "Pitango",
     "vc_tier": 2,
-    "careers_url": null,
+    "careers_url": "https://phantomgi.com/careers/apply",
     "ats": "unknown",
     "ats_params": {},
     "discovered_at": "2026-11-22T13:43:53.720996+00:00",
-    "last_verified_at": "2026-11-22T13:43:53.721008+00:00",
+    "last_verified_at": "2026-12-27T12:17:45.150700+00:00",
     "last_jobs_pulled_at": null,
     "consecutive_failures": 0
   },
@@ -47459,7 +47459,7 @@
       "org_name": "fpl"
     },
     "discovered_at": "2026-11-22T13:48:39.163269+00:00",
-    "last_verified_at": "2026-11-22T13:48:39.163280+00:00",
+    "last_verified_at": "2026-12-27T12:20:49.115186+00:00",
     "last_jobs_pulled_at": "2026-12-24T14:35:07.445129+00:00",
     "consecutive_failures": 0
   },
@@ -47468,13 +47468,13 @@
     "website": "https://www.kaizenlabs.co",
     "source_vc": "a16z",
     "vc_tier": 2,
-    "careers_url": "https://www.kaizenlabs.co/careers/",
+    "careers_url": "https://kaizenlabs.com/careers",
     "ats": "ashby",
     "ats_params": {
       "org_name": "kaizenlabs"
     },
     "discovered_at": "2026-11-22T13:48:40.237067+00:00",
-    "last_verified_at": "2026-11-22T13:48:40.237078+00:00",
+    "last_verified_at": "2026-12-27T12:20:49.965351+00:00",
     "last_jobs_pulled_at": "2026-12-24T14:35:07.492538+00:00",
     "consecutive_failures": 0
   },
@@ -47487,7 +47487,7 @@
     "ats": "unknown",
     "ats_params": {},
     "discovered_at": "2026-11-22T13:48:40.958691+00:00",
-    "last_verified_at": "2026-11-22T13:48:40.958705+00:00",
+    "last_verified_at": "2026-12-27T12:20:50.654655+00:00",
     "last_jobs_pulled_at": null,
     "consecutive_failures": 0
   },
@@ -47502,7 +47502,7 @@
       "org_name": "valkryn"
     },
     "discovered_at": "2026-11-22T13:48:42.921276+00:00",
-    "last_verified_at": "2026-11-22T13:48:42.921287+00:00",
+    "last_verified_at": "2026-12-27T12:20:53.220922+00:00",
     "last_jobs_pulled_at": "2026-12-24T14:35:07.523306+00:00",
     "consecutive_failures": 0
   },
@@ -47515,7 +47515,7 @@
     "ats": "unknown",
     "ats_params": {},
     "discovered_at": "2026-11-22T13:51:29.125197+00:00",
-    "last_verified_at": "2026-11-22T13:51:29.125208+00:00",
+    "last_verified_at": "2026-12-27T12:23:55.526934+00:00",
     "last_jobs_pulled_at": null,
     "consecutive_failures": 0
   },
@@ -47618,7 +47618,7 @@
   },
   {
     "name": "Kora Security",
-    "website": "https://js.hscollectedforms.net",
+    "website": "https://js.hs-scripts.com",
     "source_vc": "Team8",
     "vc_tier": 1,
     "careers_url": null,
@@ -47631,7 +47631,7 @@
   },
   {
     "name": "Qiz Security",
-    "website": "https://js.hscollectedforms.net",
+    "website": "https://qizsecurity.com",
     "source_vc": "Team8",
     "vc_tier": 1,
     "careers_url": null,
@@ -47928,6 +47928,281 @@
     "ats_params": {},
     "discovered_at": "2026-12-20T11:26:41.482936+00:00",
     "last_verified_at": "2026-12-20T11:26:41.482952+00:00",
+    "last_jobs_pulled_at": null,
+    "consecutive_failures": 0
+  },
+  {
+    "name": "Opmed",
+    "website": "https://www.viola-group.com/portfolio/opmed",
+    "source_vc": "Viola",
+    "vc_tier": 2,
+    "careers_url": "https://careers.viola-group.com/companies",
+    "ats": "getro",
+    "ats_params": {
+      "board_host": "careers.viola-group.com"
+    },
+    "discovered_at": "2026-12-27T12:15:24.354774+00:00",
+    "last_verified_at": "2026-12-27T12:15:24.354787+00:00",
+    "last_jobs_pulled_at": null,
+    "consecutive_failures": 0
+  },
+  {
+    "name": "badger-int.com",
+    "website": "https://badger-int.com",
+    "source_vc": "Entrée Capital",
+    "vc_tier": 2,
+    "careers_url": null,
+    "ats": "unknown",
+    "ats_params": {},
+    "discovered_at": "2026-12-27T12:24:19.218459+00:00",
+    "last_verified_at": "2026-12-27T12:24:19.218469+00:00",
+    "last_jobs_pulled_at": null,
+    "consecutive_failures": 0
+  },
+  {
+    "name": "breez.technology",
+    "website": "https://breez.technology",
+    "source_vc": "Entrée Capital",
+    "vc_tier": 2,
+    "careers_url": null,
+    "ats": "unknown",
+    "ats_params": {},
+    "discovered_at": "2026-12-27T12:24:19.814430+00:00",
+    "last_verified_at": "2026-12-27T12:24:19.814441+00:00",
+    "last_jobs_pulled_at": null,
+    "consecutive_failures": 0
+  },
+  {
+    "name": "diffusion-health.com",
+    "website": "https://diffusion-health.com",
+    "source_vc": "Entrée Capital",
+    "vc_tier": 2,
+    "careers_url": null,
+    "ats": "unknown",
+    "ats_params": {},
+    "discovered_at": "2026-12-27T12:24:20.234294+00:00",
+    "last_verified_at": "2026-12-27T12:24:20.234304+00:00",
+    "last_jobs_pulled_at": null,
+    "consecutive_failures": 0
+  },
+  {
+    "name": "figures.hr",
+    "website": "https://figures.hr",
+    "source_vc": "Entrée Capital",
+    "vc_tier": 2,
+    "careers_url": "https://www.welcometothejungle.com/fr/companies/figures",
+    "ats": "unknown",
+    "ats_params": {},
+    "discovered_at": "2026-12-27T12:24:21.364592+00:00",
+    "last_verified_at": "2026-12-27T12:24:21.364609+00:00",
+    "last_jobs_pulled_at": null,
+    "consecutive_failures": 0
+  },
+  {
+    "name": "freename.io",
+    "website": "https://freename.io",
+    "source_vc": "Entrée Capital",
+    "vc_tier": 2,
+    "careers_url": null,
+    "ats": "unknown",
+    "ats_params": {},
+    "discovered_at": "2026-12-27T12:24:22.183580+00:00",
+    "last_verified_at": "2026-12-27T12:24:22.183590+00:00",
+    "last_jobs_pulled_at": null,
+    "consecutive_failures": 0
+  },
+  {
+    "name": "generalmedicine.co",
+    "website": "https://generalmedicine.co",
+    "source_vc": "Entrée Capital",
+    "vc_tier": 2,
+    "careers_url": "https://generalmedicine.co/company/careers/",
+    "ats": "ashby",
+    "ats_params": {
+      "org_name": "general-medicine"
+    },
+    "discovered_at": "2026-12-27T12:24:22.890003+00:00",
+    "last_verified_at": "2026-12-27T12:24:22.890013+00:00",
+    "last_jobs_pulled_at": null,
+    "consecutive_failures": 0
+  },
+  {
+    "name": "gethelios.dev",
+    "website": "https://gethelios.dev",
+    "source_vc": "Entrée Capital",
+    "vc_tier": 2,
+    "careers_url": "https://snyk.io/careers/",
+    "ats": "unknown",
+    "ats_params": {},
+    "discovered_at": "2026-12-27T12:24:23.873798+00:00",
+    "last_verified_at": "2026-12-27T12:24:23.873814+00:00",
+    "last_jobs_pulled_at": null,
+    "consecutive_failures": 0
+  },
+  {
+    "name": "www.lasso.security",
+    "website": "https://www.lasso.security",
+    "source_vc": "Entrée Capital",
+    "vc_tier": 2,
+    "careers_url": "https://www.lasso.security/careers",
+    "ats": "unknown",
+    "ats_params": {},
+    "discovered_at": "2026-12-27T12:24:24.229906+00:00",
+    "last_verified_at": "2026-12-27T12:24:24.229919+00:00",
+    "last_jobs_pulled_at": null,
+    "consecutive_failures": 0
+  },
+  {
+    "name": "www.mural.xyz",
+    "website": "https://www.mural.xyz",
+    "source_vc": "Entrée Capital",
+    "vc_tier": 2,
+    "careers_url": "https://muralpay.com/company#careers",
+    "ats": "ashby",
+    "ats_params": {
+      "org_name": "careers.mural"
+    },
+    "discovered_at": "2026-12-27T12:24:24.807205+00:00",
+    "last_verified_at": "2026-12-27T12:24:24.807215+00:00",
+    "last_jobs_pulled_at": null,
+    "consecutive_failures": 0
+  },
+  {
+    "name": "www.pointfive.co",
+    "website": "https://www.pointfive.co",
+    "source_vc": "Entrée Capital",
+    "vc_tier": 2,
+    "careers_url": "https://www.pointfive.co/careers",
+    "ats": "ashby",
+    "ats_params": {
+      "org_name": "pointfive"
+    },
+    "discovered_at": "2026-12-27T12:24:25.059075+00:00",
+    "last_verified_at": "2026-12-27T12:24:25.059088+00:00",
+    "last_jobs_pulled_at": null,
+    "consecutive_failures": 0
+  },
+  {
+    "name": "qryptonite.ai",
+    "website": "https://qryptonite.ai",
+    "source_vc": "Entrée Capital",
+    "vc_tier": 2,
+    "careers_url": "https://qryptonite.ai/careers/",
+    "ats": "unknown",
+    "ats_params": {},
+    "discovered_at": "2026-12-27T12:24:25.428024+00:00",
+    "last_verified_at": "2026-12-27T12:24:25.428035+00:00",
+    "last_jobs_pulled_at": null,
+    "consecutive_failures": 0
+  },
+  {
+    "name": "quantumtransistors.com",
+    "website": "https://quantumtransistors.com",
+    "source_vc": "Entrée Capital",
+    "vc_tier": 2,
+    "careers_url": "https://quantumtransistors.com/career/",
+    "ats": "unknown",
+    "ats_params": {},
+    "discovered_at": "2026-12-27T12:24:26.492973+00:00",
+    "last_verified_at": "2026-12-27T12:24:26.492984+00:00",
+    "last_jobs_pulled_at": null,
+    "consecutive_failures": 0
+  },
+  {
+    "name": "regal.io",
+    "website": "https://regal.io",
+    "source_vc": "Entrée Capital",
+    "vc_tier": 2,
+    "careers_url": "https://jobs.lever.co/regal.ai",
+    "ats": "lever",
+    "ats_params": {
+      "company_slug": "regal.ai"
+    },
+    "discovered_at": "2026-12-27T12:24:30.404803+00:00",
+    "last_verified_at": "2026-12-27T12:24:30.404815+00:00",
+    "last_jobs_pulled_at": null,
+    "consecutive_failures": 0
+  },
+  {
+    "name": "resolight.ai",
+    "website": "https://resolight.ai",
+    "source_vc": "Entrée Capital",
+    "vc_tier": 2,
+    "careers_url": null,
+    "ats": "unknown",
+    "ats_params": {},
+    "discovered_at": "2026-12-27T12:24:32.382507+00:00",
+    "last_verified_at": "2026-12-27T12:24:32.382518+00:00",
+    "last_jobs_pulled_at": null,
+    "consecutive_failures": 0
+  },
+  {
+    "name": "www.talon-sec.com",
+    "website": "https://www.talon-sec.com",
+    "source_vc": "Entrée Capital",
+    "vc_tier": 2,
+    "careers_url": "https://jobs.paloaltonetworks.com/en/",
+    "ats": "talentbrew",
+    "ats_params": {
+      "host": "jobs.paloaltonetworks.com",
+      "facet": "israel"
+    },
+    "discovered_at": "2026-12-27T12:24:34.062313+00:00",
+    "last_verified_at": "2026-12-27T12:24:34.062329+00:00",
+    "last_jobs_pulled_at": null,
+    "consecutive_failures": 0
+  },
+  {
+    "name": "traysar.com",
+    "website": "http://traysar.com",
+    "source_vc": "Entrée Capital",
+    "vc_tier": 2,
+    "careers_url": "https://traysar.com/#hiring",
+    "ats": "ashby",
+    "ats_params": {
+      "org_name": "traysar"
+    },
+    "discovered_at": "2026-12-27T12:24:34.477309+00:00",
+    "last_verified_at": "2026-12-27T12:24:34.477318+00:00",
+    "last_jobs_pulled_at": null,
+    "consecutive_failures": 0
+  },
+  {
+    "name": "ultra.security",
+    "website": "https://ultra.security",
+    "source_vc": "Entrée Capital",
+    "vc_tier": 2,
+    "careers_url": "https://ultra.security/careers",
+    "ats": "unknown",
+    "ats_params": {},
+    "discovered_at": "2026-12-27T12:24:34.970550+00:00",
+    "last_verified_at": "2026-12-27T12:24:34.970566+00:00",
+    "last_jobs_pulled_at": null,
+    "consecutive_failures": 0
+  },
+  {
+    "name": "Unfold",
+    "website": "http://unfold.ai",
+    "source_vc": "Entrée Capital",
+    "vc_tier": 2,
+    "careers_url": null,
+    "ats": "unknown",
+    "ats_params": {},
+    "discovered_at": "2026-12-27T12:24:35.225569+00:00",
+    "last_verified_at": "2026-12-27T12:24:35.225579+00:00",
+    "last_jobs_pulled_at": null,
+    "consecutive_failures": 0
+  },
+  {
+    "name": "www.hey-vero.com",
+    "website": "https://www.hey-vero.com",
+    "source_vc": "Entrée Capital",
+    "vc_tier": 2,
+    "careers_url": null,
+    "ats": "unknown",
+    "ats_params": {},
+    "discovered_at": "2026-12-27T12:24:35.361904+00:00",
+    "last_verified_at": "2026-12-27T12:24:35.361913+00:00",
     "last_jobs_pulled_at": null,
     "consecutive_failures": 0
   }
